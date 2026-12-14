@@ -20,7 +20,7 @@ def main():
 <div class="tradeoffs"><section class="pros"><h3>Pros</h3><ul>{items('pros')}</ul></section><section class="cons"><h3>Cons</h3><ul>{items('cons')}</ul></section></div>
 <div class="sources"><span>Sources:</span>{sources}</div></article>''')
     page=root/'index.html';source=page.read_text()
-    source,count=re.subn(r'(<section class="cards" aria-label=").*?(</section>\s*<footer>)',lambda m:'<section class="cards" aria-label="Six technology cheatsheets">\n'+'\n'.join(cards)+'\n</section>\n<footer>',source,flags=re.S)
+    source,count=re.subn(r'(<section class="cards" aria-label=").*?(</section>\s*</main>)',lambda m:'<section class="cards" aria-label="Six technology cheatsheets">\n'+'\n'.join(cards)+'\n</section>\n</main>',source,flags=re.S)
     if count!=1:raise ValueError('Expected one technology card region')
     source,count=re.subn(r'const EXAMPLES=.*?;\nconst guides=',lambda m:'const EXAMPLES='+json.dumps(data['examples'],ensure_ascii=False).replace('<','\\u003c')+';\nconst guides=',source,flags=re.S)
     if count!=1:raise ValueError('Expected one examples object')
