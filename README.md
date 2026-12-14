@@ -6,7 +6,7 @@ A standalone training cheatsheet for PostgreSQL, Apache Flink, Apache Spark, Apa
 
 Download this repository and open **index.html** in a browser. The page needs no build step, JavaScript libraries or internet connection for its explanations and embedded instructions. Live portals and external source links require network access.
 
-Each of the six concise technology cards contains a one-line history, a plain-English explanation, examples of well-known users/services, pros, cons, and an example from the chosen lab.
+Each of the six concise technology cards contains a one-line history, a plain-English explanation, examples of well-known users/services, pros, and cons.
 
 The three **Read instructions** links open the full guides inside the page. **Markdown on GitHub** opens the corresponding original `.md` file. The **Print / save PDF** button opens your browser's print dialog.
 
@@ -24,7 +24,7 @@ The instruction guides are copies of the guides delivered with the deployed labs
 
 ## Maintain the standalone instructions
 
-Card text and examples are maintained in `tools/cards.json`. After changing it, run:
+Card text is maintained in `tools/cards.json`. After changing it, run:
 
 ```bash
 python3 tools/render_cards.py
