@@ -6,7 +6,7 @@ A standalone training cheatsheet for PostgreSQL, Apache Flink, Apache Spark, Apa
 
 Download this repository and open **index.html** in a browser. The page needs no build step, JavaScript libraries or internet connection for its explanations and embedded instructions. Live portals and external source links require network access.
 
-Each of the six concise technology cards contains a one-line history, a plain-English explanation, examples of well-known users/services, pros, and cons.
+Each of the six concise technology cards contains a one-line history, a plain-English explanation, examples of well-known users/services, pros, cons, and three customer discovery questions. The questions explore operational risks and business impact; they do not assume the customer has those problems. Research links appear below the questions.
 
 The three **?** buttons open the full guides inside the page. **Markdown on GitHub** opens the corresponding original `.md` file. The **Print / save PDF** button opens your browser's print dialog.
 

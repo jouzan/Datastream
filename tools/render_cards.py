@@ -12,12 +12,14 @@ def main():
         e=lambda key:html.escape(card[key])
         items=lambda key:''.join('<li>'+html.escape(item)+'</li>' for item in card[key])
         sources=''.join('<a href="'+html.escape(url,quote=True)+'" target="_blank" rel="noopener">'+html.escape(title)+'</a>' for title,url in card['sources'])
+        question_sources=''.join('<a href="'+html.escape(url,quote=True)+'" target="_blank" rel="noopener">'+html.escape(title)+'</a>' for title,url in card['question_sources'])
         cards.append(f'''<article class="card" style="--accent:{e('accent')};--tint:{e('tint')}" id="{e('id')}">
 <div class="card-head"><div class="icon" aria-hidden="true"><svg viewBox="0 0 32 32">{card['icon']}</svg></div><div><h2>{e('title')}</h2><div class="category">{e('category')}</div></div></div>
 <p class="tagline">{e('tagline')}</p><p class="history">{e('history')}</p>
 <section class="block"><h3>What it does</h3><p>{e('plain')}</p></section>
 <section class="block company-list"><h3>Who uses it</h3><p>{card['users']}</p></section>
 <div class="tradeoffs"><section class="pros"><h3>Pros</h3><ul>{items('pros')}</ul></section><section class="cons"><h3>Cons</h3><ul>{items('cons')}</ul></section></div>
+<section class="discovery"><h3>Questions to uncover pain points</h3><ol>{items('questions')}</ol><div class="sources"><span>Question research:</span>{question_sources}</div></section>
 <div class="sources"><span>Sources:</span>{sources}</div></article>''')
     page=root/'index.html';source=page.read_text()
     source,count=re.subn(r'(<section class="cards" aria-label=").*?(</section>\s*</main>)',lambda m:'<section class="cards" aria-label="Six technology cheatsheets">\n'+'\n'.join(cards)+'\n</section>\n</main>',source,flags=re.S)

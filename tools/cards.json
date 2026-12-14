@@ -32,6 +32,21 @@
           "RDS",
           "https://aws.amazon.com/rds/postgresql/"
         ]
+      ],
+      "questions": [
+        "When traffic peaks, which queries or lock waits slow the application, and how does that affect customers?",
+        "How do you know autovacuum is keeping up as tables grow, and how much manual tuning does it take?",
+        "When did you last test a point-in-time restore, and did it meet your recovery-time and data-loss targets?"
+      ],
+      "question_sources": [
+        [
+          "Vacuuming",
+          "https://www.postgresql.org/docs/current/routine-vacuuming.html"
+        ],
+        [
+          "Recovery",
+          "https://www.postgresql.org/docs/current/backup.html"
+        ]
       ]
     },
     {
@@ -65,6 +80,21 @@
         [
           "Uber & AWS",
           "https://flink.apache.org/what-is-flink/powered-by/"
+        ]
+      ],
+      "questions": [
+        "When events back up, can you pinpoint the slow operator or downstream system before alert latency breaks your target?",
+        "As saved state grows, how long do checkpoints and restart recovery take, and do they meet your availability target?",
+        "How do you handle late or out-of-order events without missing alerts or delaying results beyond what users accept?"
+      ],
+      "question_sources": [
+        [
+          "Checkpoints",
+          "https://nightlies.apache.org/flink/flink-docs-stable/docs/ops/state/large_state_tuning/"
+        ],
+        [
+          "Late events",
+          "https://nightlies.apache.org/flink/flink-docs-stable/docs/ops/debugging/debugging_event_time/"
         ]
       ]
     },
@@ -100,6 +130,17 @@
           "EMR",
           "https://aws.amazon.com/emr/features/spark/"
         ]
+      ],
+      "questions": [
+        "Which reports miss their deadline, and can you tell whether uneven data, large shuffles, or memory pressure is responsible?",
+        "How much time does your team spend tuning partitions and executor memory instead of delivering new analytics?",
+        "Are many small files slowing your reads or writes, and who owns fixing the layout as data grows?"
+      ],
+      "question_sources": [
+        [
+          "Performance tuning",
+          "https://spark.apache.org/docs/latest/sql-performance-tuning.html"
+        ]
       ]
     },
     {
@@ -129,6 +170,21 @@
         [
           "Documented users",
           "https://cwiki.apache.org/confluence/spaces/KAFKA/pages/27830481/Powered%2BBy"
+        ]
+      ],
+      "questions": [
+        "How much consumer lag can the business tolerate, and do alerts give you time to catch up before retained events expire?",
+        "When one partition becomes a hotspot, how do you rebalance throughput while preserving the ordering your applications need?",
+        "During broker failures or maintenance, have you tested whether producer acknowledgments and replica settings meet your data-loss target?"
+      ],
+      "question_sources": [
+        [
+          "Monitoring",
+          "https://kafka.apache.org/41/operations/monitoring/"
+        ],
+        [
+          "Retention & replicas",
+          "https://kafka.apache.org/41/configuration/topic-configs/"
         ]
       ]
     },
@@ -164,6 +220,25 @@
           "ElastiCache",
           "https://aws.amazon.com/elasticache/redis/"
         ]
+      ],
+      "questions": [
+        "When memory fills, which keys get evicted, and what happens to application latency and database load as cache misses rise?",
+        "What data loss is acceptable after a restart or failover, and have you tested that against your persistence settings?",
+        "When tail latency spikes, can you separate slow commands from persistence pauses and network delays quickly enough?"
+      ],
+      "question_sources": [
+        [
+          "Eviction",
+          "https://redis.io/docs/latest/reference/eviction/"
+        ],
+        [
+          "Persistence",
+          "https://redis.io/docs/latest/manual/persistence/"
+        ],
+        [
+          "Latency",
+          "https://redis.io/docs/latest/operate/oss_and_stack/management/optimization/latency/"
+        ]
       ]
     },
     {
@@ -197,6 +272,25 @@
         [
           "Expedia",
           "https://www.youtube.com/watch?v=fPogDYZZiU4"
+        ]
+      ],
+      "questions": [
+        "For EMR on EC2, how much spend comes from idle clusters, and what prevents shutdown rules from interrupting useful work?",
+        "When demand spikes or Spot capacity disappears, can scaling and retries still meet your report deadline?",
+        "How much engineering effort goes into validating Spark jobs and dependencies on a new EMR release before upgrading?"
+      ],
+      "question_sources": [
+        [
+          "Idle costs",
+          "https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-auto-termination-policy.html"
+        ],
+        [
+          "Scaling",
+          "https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-managed-scaling.html"
+        ],
+        [
+          "Upgrades",
+          "https://docs.aws.amazon.com/whitepapers/latest/amazon-emr-migration-guide/securing-resources.html"
         ]
       ]
     }
