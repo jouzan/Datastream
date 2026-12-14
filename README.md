@@ -14,11 +14,11 @@ The three **?** buttons open the full guides inside the page. **Markdown on GitH
 
 | Lab | Portal | Instructions |
 |---|---|---|
-| Bookstore | [Open bookstore](http://98.85.228.148/) | [Bookstore guide](docs/bookstore.md) |
-| Energy company | [Open energy dashboard](http://98.85.228.148:8088/) | [Energy guide](docs/energy.md) |
-| Trucking company | [Open Fleet HQ](http://98.85.228.148:8089/) | [Trucking guide](docs/trucking.md) |
+| Bookstore | [Open bookstore](https://d1zlgh1txrufsf.cloudfront.net/) | [Bookstore guide](docs/bookstore.md) |
+| Energy company | [Open energy dashboard](https://dromdjiyqyr42.cloudfront.net/) | [Energy guide](docs/energy.md) |
+| Trucking company | [Open Fleet HQ](https://d37ar1f16y7sz4.cloudfront.net/) | [Trucking guide](docs/trucking.md) |
 
-These addresses use the current EC2 public IPs and the lab's existing client/network access restrictions. IPs can change after an EC2 stop/start. Update the portal links and `PROCESS_PUBLIC` lab configuration if needed. Run one lab's traffic and one Spark report at a time for smooth demonstrations.
+The portal addresses above use HTTPS through CloudFront and AWS WAF, with public access limited to USA IP addresses. Direct EC2 addresses and engine consoles remain restricted to the existing home-IP and private-network rules. The private origin uses the existing EC2 instance; update it if that instance is replaced. Run one lab's traffic and one Spark report at a time for smooth demonstrations.
 
 The instruction guides are copies of the guides delivered with the deployed labs. Deployment scripts, verification artifacts and server paths mentioned in those guides belong to the original lab workspace/EC2 servers; this repository is the training companion, not a full infrastructure deployment repository. No AWS credentials or lab passwords are included.
 

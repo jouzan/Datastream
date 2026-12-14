@@ -1,3 +1,7 @@
+**Public HTTPS portal:** [https://d1zlgh1txrufsf.cloudfront.net/](https://d1zlgh1txrufsf.cloudfront.net/)
+
+Public portal access is limited to USA IP addresses through AWS WAF. Existing direct EC2 URLs and engine consoles in the instructions below still require the home-IP or private-network access.
+
 # Chapter & Stream — two-server bookstore lab
 
 Region: `us-east-1` · Account: `717279720154`

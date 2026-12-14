@@ -1,3 +1,7 @@
+**Public HTTPS portal:** [https://d37ar1f16y7sz4.cloudfront.net/](https://d37ar1f16y7sz4.cloudfront.net/)
+
+Public portal access is limited to USA IP addresses through AWS WAF. Existing direct EC2 URLs and engine consoles in the instructions below still require the home-IP or private-network access.
+
 # Uzan Cold Chain — refrigerated trucking lab
 
 ## Open the lab
