@@ -8,7 +8,7 @@ Download this repository and open **index.html** in a browser. The page needs no
 
 Each of the six concise technology cards contains a one-line history, a plain-English explanation, examples of well-known users/services, pros, and cons.
 
-The three **Read instructions** links open the full guides inside the page. **Markdown on GitHub** opens the corresponding original `.md` file. The **Print / save PDF** button opens your browser's print dialog.
+The three **?** buttons open the full guides inside the page. **Markdown on GitHub** opens the corresponding original `.md` file. The **Print / save PDF** button opens your browser's print dialog.
 
 ## Labs
 
