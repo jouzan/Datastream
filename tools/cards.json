@@ -1,0 +1,233 @@
+{
+  "cards": [
+    {
+      "id": "postgresql",
+      "title": "PostgreSQL",
+      "category": "Database",
+      "tagline": "The organized notebook.",
+      "accent": "#24708e",
+      "tint": "#edf5f9",
+      "icon": "<ellipse cx=\"16\" cy=\"7\" rx=\"10\" ry=\"4\"/><path d=\"M6 7v17c0 5 20 5 20 0V7M6 15c0 5 20 5 20 0M6 23c0 5 20 5 20 0\"/>",
+      "history": "From Michael Stonebraker’s Berkeley POSTGRES project (1986); named PostgreSQL in 1996.",
+      "plain": "Stores records in tables so apps can safely save, find, and update information.",
+      "users": "<b>GitLab:</b> users and projects. <b>Amazon RDS:</b> managed PostgreSQL.",
+      "pros": [
+        "Reliable transactions.",
+        "Flexible SQL queries."
+      ],
+      "cons": [
+        "Needs maintenance.",
+        "Large queries need tuning."
+      ],
+      "sources": [
+        [
+          "History",
+          "https://www.postgresql.org/docs/current/history.html"
+        ],
+        [
+          "GitLab",
+          "https://docs.gitlab.com/development/scalability/"
+        ],
+        [
+          "RDS",
+          "https://aws.amazon.com/rds/postgresql/"
+        ]
+      ]
+    },
+    {
+      "id": "flink",
+      "title": "Apache Flink",
+      "category": "Live processing",
+      "tagline": "The helper watching events live.",
+      "accent": "#7253a4",
+      "tint": "#f3eff9",
+      "icon": "<path d=\"m19 3-13 15h10l-3 11 13-16H16l3-10Z\"/>",
+      "history": "Grew from TU Berlin’s Stratosphere research (2009); Apache top-level project since 2014.",
+      "plain": "Reads arriving events, remembers patterns, and raises alerts as things happen.",
+      "users": "<b>Uber:</b> streaming data ingestion. <b>AWS:</b> managed Flink applications.",
+      "pros": [
+        "Fast, continuous results.",
+        "Remembers each truck’s state."
+      ],
+      "cons": [
+        "State can get complex.",
+        "Checkpoints need planning."
+      ],
+      "sources": [
+        [
+          "Origins",
+          "https://blogsarchive.apache.org/foundation/entry/the_apache_software_foundation_announces69"
+        ],
+        [
+          "Apache history",
+          "https://www.apache.org/foundation/board/minutes/Flink.html"
+        ],
+        [
+          "Uber & AWS",
+          "https://flink.apache.org/what-is-flink/powered-by/"
+        ]
+      ]
+    },
+    {
+      "id": "spark",
+      "title": "Apache Spark",
+      "category": "Data analytics",
+      "tagline": "The researcher studying the pile.",
+      "accent": "#b85b13",
+      "tint": "#fff4e8",
+      "icon": "<path d=\"M5 27V16h5v11M14 27V10h5v17M23 27V4h5v23M3 28h27\"/>",
+      "history": "Started at UC Berkeley in 2009; open-sourced in 2010 and now an Apache project.",
+      "plain": "Processes lots of data together to create summaries, rankings, and reports.",
+      "users": "<b>Netflix:</b> viewing-session pipelines. <b>Amazon EMR:</b> managed Spark.",
+      "pros": [
+        "SQL, Python, and ML tools.",
+        "Batch and streaming support."
+      ],
+      "cons": [
+        "Uses CPU and memory.",
+        "Job startup adds overhead."
+      ],
+      "sources": [
+        [
+          "History",
+          "https://spark.apache.org/history.html"
+        ],
+        [
+          "Netflix",
+          "https://netflixtechblog.com/running-apache-spark-experiments-in-my-sleep-and-on-a-plane-588816b6b5f8"
+        ],
+        [
+          "EMR",
+          "https://aws.amazon.com/emr/features/spark/"
+        ]
+      ]
+    },
+    {
+      "id": "kafka",
+      "title": "Apache Kafka",
+      "category": "Event streaming",
+      "tagline": "The conveyor belt with memory.",
+      "accent": "#25724d",
+      "tint": "#eef7f1",
+      "icon": "<circle cx=\"8\" cy=\"16\" r=\"4\"/><circle cx=\"25\" cy=\"6\" r=\"3\"/><circle cx=\"25\" cy=\"16\" r=\"3\"/><circle cx=\"25\" cy=\"26\" r=\"3\"/><path d=\"m11 14 11-7M12 16h10M11 18l11 7\"/>",
+      "history": "Created at LinkedIn; now an open-source Apache event-streaming platform.",
+      "plain": "Carries and keeps events so different programs can read or replay them.",
+      "users": "<b>LinkedIn:</b> activity events. <b>Netflix:</b> monitoring and event pipelines.",
+      "pros": [
+        "Independent readers.",
+        "Replay retained events."
+      ],
+      "cons": [
+        "Brokers need management.",
+        "Ordering is per partition."
+      ],
+      "sources": [
+        [
+          "LinkedIn",
+          "https://engineering.linkedin.com/teams/data/data-infrastructure/streams-streams-processing"
+        ],
+        [
+          "Documented users",
+          "https://cwiki.apache.org/confluence/spaces/KAFKA/pages/27830481/Powered%2BBy"
+        ]
+      ]
+    },
+    {
+      "id": "redis",
+      "title": "Redis",
+      "category": "Fast data store / cache",
+      "tagline": "The quick-access whiteboard.",
+      "accent": "#b7444d",
+      "tint": "#fff0f1",
+      "icon": "<path d=\"m3 11 13-7 13 7-13 7-13-7Zm0 6 13 7 13-7M3 23l13 7 13-7\"/>",
+      "history": "Created by Salvatore Sanfilippo in 2009 as an in-memory data store.",
+      "plain": "Keeps frequently needed answers in fast memory so dashboards respond quickly.",
+      "users": "<b>Stack Overflow:</b> cached site data. <b>ElastiCache:</b> managed Redis OSS caching.",
+      "pros": [
+        "Very fast reads and writes.",
+        "Useful counters and lists."
+      ],
+      "cons": [
+        "RAM can be expensive.",
+        "Durability depends on setup."
+      ],
+      "sources": [
+        [
+          "History",
+          "https://redis.io/blog/welcome-back-to-redis-antirez/"
+        ],
+        [
+          "Stack Overflow",
+          "https://stackoverflow.blog/2019/08/06/how-stack-overflow-caches-apps-for-a-multi-tenant-architecture/"
+        ],
+        [
+          "ElastiCache",
+          "https://aws.amazon.com/elasticache/redis/"
+        ]
+      ]
+    },
+    {
+      "id": "emr",
+      "title": "Amazon EMR",
+      "category": "AWS managed analytics",
+      "tagline": "The managed workshop for engines.",
+      "accent": "#8c5b10",
+      "tint": "#fff8e9",
+      "icon": "<path d=\"M8 20H6a5 5 0 0 1-1-10 8 8 0 0 1 15-3 6 6 0 1 1 5 13h-2M12 17v10M17 14v13M22 18v9M10 28h14\"/>",
+      "history": "Launched by AWS in 2009 as Amazon Elastic MapReduce.",
+      "plain": "An AWS service that runs engines such as Spark; EMR is not Spark itself.",
+      "users": "<b>FINRA:</b> market-data analysis. <b>Expedia:</b> documented payments analytics.",
+      "pros": [
+        "Less cluster administration.",
+        "Scalable processing options."
+      ],
+      "cons": [
+        "Additional AWS charges.",
+        "Still needs configuration."
+      ],
+      "sources": [
+        [
+          "AWS launch",
+          "https://aws.amazon.com/blogs/aws/announcing-amazon-elastic-mapreduce/"
+        ],
+        [
+          "FINRA",
+          "https://aws.amazon.com/blogs/publicsector/finra-cat-selects-aws-for-consolidated-audit-trail/"
+        ],
+        [
+          "Expedia",
+          "https://www.youtube.com/watch?v=fPogDYZZiU4"
+        ]
+      ]
+    }
+  ],
+  "examples": {
+    "bookstore": {
+      "label": "Bookstore",
+      "postgresql": "Keeps customers, books, stock, and orders.",
+      "flink": "Updates live sales totals and flags low stock or suspicious orders.",
+      "spark": "Reads S3 orders and ranks books by revenue.",
+      "kafka": "Carries page views and captured order/inventory changes.",
+      "redis": "Holds live counters, alerts, and the latest Spark report for the dashboard.",
+      "emr": "Not deployed. Spark runs on EC2; EMR could host the same kind of batch report."
+    },
+    "energy": {
+      "label": "Energy company",
+      "postgresql": "Keeps fictional homes, regions, and customer outage reports.",
+      "flink": "Detects grid stress, overheating, and clusters of outage calls.",
+      "spark": "Summarizes regional demand from archived S3 samples.",
+      "kafka": "Carries sampled meters, modeled grid summaries, weather, and outage reports.",
+      "redis": "Holds current grid readings, graphs, and incidents for the dashboard.",
+      "emr": "Not deployed. Spark runs on EC2; EMR is a managed alternative for larger reports."
+    },
+    "trucking": {
+      "label": "Trucking company",
+      "postgresql": "Keeps trucks, drivers, routes, and configured thresholds.",
+      "flink": "Alerts on two speeding episodes, sustained low fridge temperature, and GPS loss.",
+      "spark": "Analyzes S3 readings for speeding, cold cargo, and missing GPS.",
+      "kafka": "Carries GPS, speed, and temperature from 1,000 simulated trucks.",
+      "redis": "Holds each truck’s latest position, readings, history, and alerts.",
+      "emr": "Not deployed. The EC2 Spark job could move to EMR if the fleet workload grew."
+    }
+  }
+}
